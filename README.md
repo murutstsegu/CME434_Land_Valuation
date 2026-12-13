@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1494470447.svg)](https://doi.org/10.5281/zenodo.25139256)
+
 # A GIS and ML-Based Land Parcel Valuation System for Decision Support
 
 **Course:** CME434 Geographic Information Systems
@@ -9,7 +11,7 @@
 - [Teammate Name] - [Student Number]
 
 ## Live Web Application
-🔗 **[PASTE YOUR STREAMLIT APP LINK HERE ONCE IT IS DEPLOYED]**
+(https://cme434landvaluation-jigel5ydvydzdy3jicbyfc.streamlit.app)
 
 ## Project Overview
 This project is a Decision Support System designed to estimate land values (TL/m²) in Bolu, Turkey. It uses a dataset of 395 manually collected "Satılık Arsa" (land for sale) listings. 
