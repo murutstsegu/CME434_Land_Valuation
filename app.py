@@ -8,7 +8,10 @@ st.set_page_config(page_title="Bolu Land Valuation", layout="wide")
 
 st.sidebar.image("https://upload.wikimedia.org/wikipedia/tr/0/07/Karab%C3%BCk_%C3%9Cniversitesi_logo.png", width=100)
 st.sidebar.header("CME434 GIS Final Project")
-st.sidebar.write("**Students:** [Your Names Here]")
+st.sidebar.write("**Students:** [GROUP MEMBERS]")
+st.sidebar.write("**Students:** [Yusuf abdinasir warfa]")
+st.sidebar.write("**Students:** [Muruts Tsegu Gebretsadik]")
+st.sidebar.write("**Students:** [Abdirizak Hashim Ali]")
 st.sidebar.write("**Supervisor:** Dr.Öğr.Üyesi Sohaib K M Abujayyab")
 st.sidebar.write("**Course:** Geographic Information Systems")
 
